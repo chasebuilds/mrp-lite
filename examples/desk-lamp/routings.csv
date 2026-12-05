@@ -1,0 +1,5 @@
+item,work_center,hours_per_unit,setup_hours
+LAMP-KIT,ASSEMBLY,0.25,0.5
+CLIP-KIT,ASSEMBLY,0.15,0.5
+BASE-ASM,MACHINING,0.06,1.5
+ARM-ASM,MACHINING,0.05,2

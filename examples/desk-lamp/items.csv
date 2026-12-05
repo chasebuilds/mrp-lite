@@ -1,0 +1,17 @@
+item,description,type,uom,lead_time,lot_rule,lot_qty,min_qty,max_qty,multiple,poq_periods,annual_demand,setup_cost,holding_cost,safety_stock,scrap_pct,on_hand
+LAMP-KIT,Desk lamp kit,make,EA,1,LFL,,,,,,,,,10,,170
+CLIP-KIT,Clip light kit,make,EA,1,POQ,,,,,2,,,,0,,45
+BASE-ASM,Weighted base assembly,make,EA,1,FOQ,120,,,,,,,,0,2,150
+ARM-ASM,Spring arm assembly,make,EA,1,EOQ,,,,,,,60,2.5,0,3,230
+SHADE,Aluminum shade,buy,EA,2,MINMAX,,100,400,50,,,,,0,,260
+LED-MOD,LED module 5W,buy,EA,3,POQ,,,,,3,,,,40,,420
+LED-MOD2,LED module 7W (replaces 5W on the lamp),buy,EA,3,LFL,,,,,,,,,0,,0
+CORD-SET,Inline switch cord set,buy,EA,2,FOQ,200,,,,,,,,20,,200
+BASE-PLATE,Powder-coated base plate,buy,EA,2,LFL,,,,,,,,,0,,300
+STEEL-WEIGHT,Steel weight puck,buy,EA,3,EOQ,,,,,,,40,0.8,0,,60
+ARM-TUBE,Arm tube 300 mm,buy,EA,2,MINMAX,,200,1000,100,,,,,0,,1100
+SPRING,Tension spring,buy,EA,1,FOQ,500,,,,,,,,0,,1000
+M4-SCREW,M4 x 10 screw,buy,EA,1,FOQ,2000,,,,,,,,200,,4000
+CLAMP,Spring clamp,buy,EA,2,LFL,,,,,,,,,0,,30
+INSTR,Printed instruction card,buy,SHEET,1,LFL,,,,,,,,,0,,300
+THREADLOCK,Thread locker,buy,ML,2,FOQ,250,,,,,,,,0,,300

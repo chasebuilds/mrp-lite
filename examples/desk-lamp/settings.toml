@@ -1,0 +1,11 @@
+# mrp-lite settings (synthetic example)
+[planning]
+start = "2027-01-04"      # first planning period starts here
+bucket = "week"           # week | day
+horizon = 12              # periods
+order_decimals = 0        # planned orders round UP to this many decimals
+reschedule_tolerance = 0  # periods of slack before expedite / de-expedite fires
+
+[calendar]
+weekend = ["sat", "sun"]
+holidays = ["2027-01-18", "2027-02-15"]
