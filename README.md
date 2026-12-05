@@ -232,6 +232,11 @@ for lumpy demand. These are synthetic patterns with one cost ratio; your costs w
 Every dataset here is synthetic: the desk lamp kit, clip light kit, parts, quantities, purchase orders
 and work centers are invented for the example. No real company or product data is included.
 
+## Related projects
+
+- [stock-forecast](https://github.com/chasebuilds/stock-forecast): inventory demand forecasting and reorder points
+- [cycle-count](https://github.com/chasebuilds/cycle-count): inventory cycle counting and count variance
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
