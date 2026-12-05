@@ -236,6 +236,7 @@ and work centers are invented for the example. No real company or product data i
 
 - [stock-forecast](https://github.com/chasebuilds/stock-forecast): inventory demand forecasting and reorder points
 - [cycle-count](https://github.com/chasebuilds/cycle-count): inventory cycle counting and count variance
+- [bom-cost](https://github.com/chasebuilds/bom-cost): bill of materials cost rollup
 
 ## License
 
